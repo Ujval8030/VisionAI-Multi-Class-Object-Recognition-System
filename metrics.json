@@ -1,0 +1,9 @@
+
+{
+    "project": "VisionAI - Multi-Class Object Recognition",
+    "dataset": "CIFAR-10",
+    "model": "ResNet-18 Transfer Learning",
+    "validation_accuracy_percent": null,
+    "best_validation_accuracy_percent": null,
+    "history": []
+}
